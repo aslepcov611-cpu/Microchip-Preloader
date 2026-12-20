@@ -1,5 +1,7 @@
 # Проект "Microchip-Preloader"
 
+![Демонстрация](./assets/Mircrochip.gif)
+
 ## Описание проекта
 - Анимация с микрочипом
 
